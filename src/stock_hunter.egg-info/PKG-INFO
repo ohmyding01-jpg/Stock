@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: stock-hunter
+Version: 0.1.0
+Summary: Automated event hunter and trading research assistant
+Requires-Python: >=3.10
+Requires-Dist: rich>=13.0.0
+Requires-Dist: tabulate>=0.9.0

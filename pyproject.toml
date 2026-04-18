@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stock-hunter"
+version = "0.1.0"
+description = "Automated event hunter and trading research assistant"
+requires-python = ">=3.10"
+dependencies = [
+    "rich>=13.0.0",
+    "tabulate>=0.9.0",
+]
+
+[project.scripts]
+stock-hunter = "stock_hunter.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
