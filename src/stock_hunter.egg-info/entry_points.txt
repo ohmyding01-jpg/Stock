@@ -1,2 +1,0 @@
-[console_scripts]
-stock-hunter = stock_hunter.main:main
